@@ -1,0 +1,4 @@
+gensim
+pandas
+nltk
+kagglehub
